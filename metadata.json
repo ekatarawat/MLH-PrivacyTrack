@@ -1,0 +1,6 @@
+{
+  "name": "PrivacyLens",
+  "description": "Manifest V3 Chrome extension showing third-party domains observed per tab with local classification, SVG graph, and optional Claude explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
