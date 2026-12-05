@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "PrivacyTrack",
+  "version": "0.1",
+  "description": "Observe third-party domains contacted per tab with clear, cautious privacy insights.",
+  "permissions": ["webRequest", "storage"],
+  "host_permissions": ["<all_urls>", "https://generativelanguage.googleapis.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

@@ -128,9 +128,7 @@ export default function App() {
 
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 flex gap-3 text-xs text-amber-900">
             <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5 text-amber-700" />
-            <div>
-              <strong>Demo Security Note:</strong> Never commit or share an extension folder after entering an API key, set a low spending limit, and check the model constants in <code className="px-1 py-0.5 bg-amber-100 rounded">popup.js</code>.
-            </div>
+            
           </div>
         </div>
 
